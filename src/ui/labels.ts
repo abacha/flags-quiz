@@ -42,4 +42,5 @@ export const STATUS_BADGE: Record<Status, string> = {
   nonMember: 'Não-membro',
   ukNation: 'Nação do Reino Unido',
   territory: 'Território',
+  organization: 'Organização',
 };

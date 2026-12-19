@@ -32,25 +32,31 @@ const codesWith = (status: Status) =>
     .sort();
 
 describe('countries', () => {
-  it('has 248 flags: 193 UN members, 5 other states, 4 UK nations and 46 territories', () => {
-    expect(countries).toHaveLength(248);
+  it('has 254 flags: 193 UN members, 5 other states, 4 UK nations, 50 territories and 2 organizations', () => {
+    expect(countries).toHaveLength(254);
     expect(codesWith('un')).toHaveLength(193);
     expect(codesWith('nonMember')).toEqual(['eh', 'ps', 'tw', 'va', 'xk']);
     expect(codesWith('ukNation')).toEqual(['gb-eng', 'gb-nir', 'gb-sct', 'gb-wls']);
-    expect(codesWith('territory')).toHaveLength(46);
+    expect(codesWith('territory')).toHaveLength(50);
+    expect(codesWith('organization')).toEqual(['eu', 'un']);
   });
 
-  it('leaves out the US states, the flags without a continent and the flags identical to another one', () => {
+  it('holds every emoji flag except the US states and the flags identical to another one', () => {
     expect(countries.filter((c) => c.iso2.startsWith('us-'))).toEqual([]);
-    for (const code of ['eu', 'un', 'aq', 'um', 'bv', 'sj', 'mf', 'hm']) expect(byIso.has(code)).toBe(false);
+    for (const code of ['um', 'bv', 'sj', 'mf', 'hm', 'cp', 'ea', 'dg']) expect(byIso.has(code)).toBe(false);
+    for (const code of ['ac', 'ta', 'sh', 'aq', 'ic', 'eu', 'un']) expect(byIso.has(code)).toBe(true);
+  });
+
+  it('gives Saint Helena, Ascension and Tristan da Cunha a flag each', () => {
+    expect(['sh', 'ac', 'ta'].map((code) => byIso.get(code)?.name)).toEqual(['Santa Helena', 'Ilha de Ascensão', 'Tristão da Cunha']);
   });
 
   it.each([
-    ['africa', 60],
-    ['americas', 55],
+    ['africa', 63],
+    ['americas', 56],
     ['asia', 50],
-    ['europe', 56],
-    ['oceania', 27],
+    ['europe', 57],
+    ['oceania', 28],
   ] as const)('puts the right number of flags in %s', (continent, size) => {
     expect(countries.filter((c) => c.continent === continent)).toHaveLength(size);
   });

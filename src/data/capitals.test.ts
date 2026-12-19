@@ -24,8 +24,8 @@ describe('capitals data', () => {
     }
   });
 
-  it('excludes the United Kingdom, the entries with no seat of their own and Norfolk', () => {
-    expect(capitalsExcluded).toEqual(['gb', 'gs', 'io', 'nf', 'tk']);
+  it('excludes the United Kingdom, the entries with no seat of their own, and Norfolk and Ascension whose capitals share a name with another', () => {
+    expect(capitalsExcluded).toEqual(['ac', 'aq', 'eu', 'gb', 'gs', 'io', 'nf', 'tk', 'un']);
   });
 
   it('gives every entry a named capital and coordinates on the globe', () => {

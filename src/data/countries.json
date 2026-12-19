@@ -1,5 +1,17 @@
 [
   {
+    "iso2": "ac",
+    "name": "Ilha de Ascensão",
+    "continent": "africa",
+    "status": "territory",
+    "tier": 3,
+    "aliases": [
+      "Ascensão",
+      "Ascension Island",
+      "Ascension"
+    ]
+  },
+  {
     "iso2": "ad",
     "name": "Andorra",
     "continent": "europe",
@@ -73,6 +85,17 @@
     "status": "un",
     "tier": 1,
     "aliases": []
+  },
+  {
+    "iso2": "aq",
+    "name": "Antártida",
+    "continent": "oceania",
+    "status": "territory",
+    "tier": 3,
+    "aliases": [
+      "Antártica",
+      "Antarctica"
+    ]
   },
   {
     "iso2": "ar",
@@ -473,7 +496,7 @@
     "name": "Cabo Verde",
     "continent": "africa",
     "status": "un",
-    "tier": 2,
+    "tier": 1,
     "aliases": [
       "Cape Verde"
     ]
@@ -650,6 +673,16 @@
     ]
   },
   {
+    "iso2": "eu",
+    "name": "União Europeia",
+    "continent": "europe",
+    "status": "organization",
+    "tier": 1,
+    "aliases": [
+      "European Union"
+    ]
+  },
+  {
     "iso2": "fi",
     "name": "Finlândia",
     "continent": "europe",
@@ -752,7 +785,7 @@
     "name": "Irlanda do Norte",
     "continent": "europe",
     "status": "ukNation",
-    "tier": 2,
+    "tier": 3,
     "aliases": [
       "Northern Ireland"
     ]
@@ -762,7 +795,7 @@
     "name": "Escócia",
     "continent": "europe",
     "status": "ukNation",
-    "tier": 1,
+    "tier": 2,
     "aliases": [
       "Scotland"
     ]
@@ -837,7 +870,7 @@
     "name": "Groenlândia",
     "continent": "americas",
     "status": "territory",
-    "tier": 1,
+    "tier": 2,
     "aliases": [
       "Greenland"
     ]
@@ -982,6 +1015,18 @@
     "tier": 2,
     "aliases": [
       "Hungary"
+    ]
+  },
+  {
+    "iso2": "ic",
+    "name": "Ilhas Canárias",
+    "continent": "africa",
+    "status": "territory",
+    "tier": 2,
+    "aliases": [
+      "Canárias",
+      "Canary Islands",
+      "Islas Canarias"
     ]
   },
   {
@@ -1916,12 +1961,11 @@
   },
   {
     "iso2": "sh",
-    "name": "Santa Helena, Ascensão e Tristão da Cunha",
+    "name": "Santa Helena",
     "continent": "africa",
     "status": "territory",
     "tier": 3,
     "aliases": [
-      "Santa Helena",
       "Saint Helena"
     ]
   },
@@ -2002,7 +2046,7 @@
     "name": "São Tomé e Príncipe",
     "continent": "africa",
     "status": "un",
-    "tier": 3,
+    "tier": 2,
     "aliases": [
       "São Tomé and Príncipe"
     ]
@@ -2046,6 +2090,16 @@
       "Suazilândia",
       "Eswatini",
       "Swaziland"
+    ]
+  },
+  {
+    "iso2": "ta",
+    "name": "Tristão da Cunha",
+    "continent": "africa",
+    "status": "territory",
+    "tier": 3,
+    "aliases": [
+      "Tristan da Cunha"
     ]
   },
   {
@@ -2219,6 +2273,18 @@
     "status": "un",
     "tier": 1,
     "aliases": []
+  },
+  {
+    "iso2": "un",
+    "name": "Nações Unidas",
+    "continent": "americas",
+    "status": "organization",
+    "tier": 1,
+    "aliases": [
+      "ONU",
+      "Organização das Nações Unidas",
+      "United Nations"
+    ]
   },
   {
     "iso2": "us",

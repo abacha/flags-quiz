@@ -11,16 +11,16 @@ describe('poolFor', () => {
     ['hard', 3],
   ] as const)('gives only tier %s countries on %s', (difficulty, tier) => {
     const pool = poolFor(countries, 'africa', difficulty);
-    expect(pool).toHaveLength(20);
+    expect(pool).toHaveLength(21);
     expect(pool.every((c) => c.tier === tier)).toBe(true);
   });
 
   it.each([
-    ['africa', [20, 20, 20, 60]],
-    ['americas', [19, 18, 18, 55]],
+    ['africa', [21, 21, 21, 63]],
+    ['americas', [19, 19, 18, 56]],
     ['asia', [17, 17, 16, 50]],
-    ['europe', [19, 19, 18, 56]],
-    ['oceania', [9, 9, 9, 27]],
+    ['europe', [19, 19, 19, 57]],
+    ['oceania', [9, 9, 10, 28]],
   ] as const)('sizes the %s pools', (continent, sizes) => {
     expect(LEVELS.map((d) => poolFor(countries, continent, d).length)).toEqual(sizes);
   });
@@ -28,11 +28,11 @@ describe('poolFor', () => {
 
 describe('goalFor', () => {
   it.each([
-    ['africa', [18, 26, 37, 44]],
-    ['americas', [17, 24, 33, 40]],
+    ['africa', [19, 28, 38, 46]],
+    ['americas', [17, 25, 33, 41]],
     ['asia', [15, 23, 29, 37]],
-    ['europe', [17, 25, 33, 41]],
-    ['oceania', [15, 15, 17, 20]],
+    ['europe', [17, 25, 35, 42]],
+    ['oceania', [15, 15, 19, 21]],
   ] as const)('scales the %s goals with the pool', (continent, goals) => {
     expect(LEVELS.map((d) => goalFor(d, poolFor(countries, continent, d).length))).toEqual(goals);
   });
@@ -52,7 +52,7 @@ describe('Mundo', () => {
 
   it('sizes the pools and scales the goals', () => {
     const sizes = LEVELS.map((d) => poolFor(countries, 'world', d).length);
-    expect(sizes).toEqual([84, 83, 81, 248]);
-    expect(LEVELS.map((d, i) => goalFor(d, sizes[i]))).toEqual([73, 108, 147, 180]);
+    expect(sizes).toEqual([85, 85, 84, 254]);
+    expect(LEVELS.map((d, i) => goalFor(d, sizes[i]))).toEqual([74, 111, 152, 184]);
   });
 });

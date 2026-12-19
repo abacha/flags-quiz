@@ -15,7 +15,7 @@ const ctx: FormatContext = { pool, world: countries, similarGroups, similarNames
 
 describe('STATUS_BADGE', () => {
   it('names every status', () => {
-    expect(STATUS_BADGE).toEqual({ un: 'ONU', nonMember: 'Não-membro', ukNation: 'Nação do Reino Unido', territory: 'Território' });
+    expect(STATUS_BADGE).toEqual({ un: 'ONU', nonMember: 'Não-membro', ukNation: 'Nação do Reino Unido', territory: 'Território', organization: 'Organização' });
   });
 });
 

@@ -1198,7 +1198,7 @@
     ],
     "coords": [
       -61.73,
-      16.0
+      16
     ]
   },
   "gq": {
@@ -1355,6 +1355,26 @@
     "coords": [
       19.04,
       47.5
+    ]
+  },
+  "ic": {
+    "capitals": [
+      {
+        "name": "Santa Cruz de Tenerife",
+        "aliases": [
+          "Santa Cruz"
+        ]
+      },
+      {
+        "name": "Las Palmas de Gran Canaria",
+        "aliases": [
+          "Las Palmas"
+        ]
+      }
+    ],
+    "coords": [
+      -16.25,
+      28.47
     ]
   },
   "id": {
@@ -1680,7 +1700,10 @@
     "capitals": [
       {
         "name": "Astana",
-        "aliases": ["Nur-Sultan", "Nursultan"]
+        "aliases": [
+          "Nur-Sultan",
+          "Nursultan"
+        ]
       }
     ],
     "coords": [
@@ -1929,7 +1952,7 @@
     ],
     "coords": [
       21.43,
-      42.0
+      42
     ]
   },
   "ml": {
@@ -2856,6 +2879,20 @@
     "coords": [
       31.13,
       -26.32
+    ]
+  },
+  "ta": {
+    "capitals": [
+      {
+        "name": "Edimburgo dos Sete Mares",
+        "aliases": [
+          "Edinburgh of the Seven Seas"
+        ]
+      }
+    ],
+    "coords": [
+      -12.31,
+      -37.07
     ]
   },
   "tc": {

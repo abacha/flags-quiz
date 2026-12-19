@@ -197,7 +197,7 @@ describe('renderHub', () => {
 
   it('words the flag table link for Mundo', () => {
     render('world');
-    expect(root.querySelector('.see-all')!.textContent).toBe('Ver as 248 bandeiras do Mundo →');
+    expect(root.querySelector('.see-all')!.textContent).toBe('Ver as 254 bandeiras do Mundo →');
   });
 
   describe('area selector', () => {

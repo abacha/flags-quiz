@@ -13,8 +13,8 @@ const four = easy.slice(0, 4);
 describe('Quiz', () => {
   it('lays every country of the pool out once and starts on the first flag of the grid', () => {
     const quiz = new Quiz(easy, seededRng(1));
-    expect(quiz.flags).toHaveLength(20);
-    expect(quiz.total).toBe(20);
+    expect(quiz.flags).toHaveLength(21);
+    expect(quiz.total).toBe(21);
     expect(new Set(quiz.flags.map((c) => c.iso2))).toEqual(new Set(easy.map((c) => c.iso2)));
     expect(quiz.current).toBe(quiz.flags[0]);
     expect(quiz.flags.every((c) => quiz.stateOf(c.iso2) === 'open')).toBe(true);
@@ -29,7 +29,7 @@ describe('Quiz', () => {
     }
     expect(asked).toEqual(quiz.flags);
     expect(quiz.status).toBe('finished');
-    expect([quiz.answeredCount, quiz.score, quiz.errors]).toEqual([20, 20, 0]);
+    expect([quiz.answeredCount, quiz.score, quiz.errors]).toEqual([21, 21, 0]);
     expect(quiz.unanswered).toEqual([]);
   });
 

@@ -27,8 +27,8 @@ describe('renderFlagTable', () => {
     expect(captions(root)).toEqual([...oceania].sort((a, b) => a.localeCompare(b, 'pt')));
   });
 
-  it('lists all 248 flags for Mundo', () => {
-    expect(captions(render('world'))).toHaveLength(248);
+  it('lists all 254 flags for Mundo', () => {
+    expect(captions(render('world'))).toHaveLength(254);
   });
 
   it('goes back to the hub on the same continent on Voltar', () => {
@@ -76,7 +76,7 @@ describe('renderFlagTable', () => {
     document.body.append(root);
     root.querySelector<HTMLButtonElement>('.names-toggle')!.click();
     root.querySelector<HTMLButtonElement>('.flag-table-item')!.click();
-    expect(root.querySelector('dialog')!.textContent).toContain('Austrália');
+    expect(root.querySelector('dialog')!.textContent).toContain('Antártida');
     root.remove();
   });
 
