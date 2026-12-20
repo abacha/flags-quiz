@@ -41,7 +41,9 @@ export function isCompleted(record: QuizRecord): boolean {
 export function mergeQuizOutcome(previous: QuizRecord, outcome: QuizOutcome): { next: QuizRecord; newRecords: NewRecords } {
   const timeMs = Math.floor(outcome.timeMs / 1000) * 1000;
   const score = previous.bestScore === undefined || outcome.score > previous.bestScore;
-  const time = outcome.finished && outcome.errors === 0 && (previous.bestTimeMs === undefined || timeMs < previous.bestTimeMs);
+  // score outranks time, as in the online ranking: a flawless quiz that scores more (the level gained countries) sets the time even if slower
+  const fasterAtSameScore = outcome.score === previous.bestScore && timeMs < (previous.bestTimeMs ?? Infinity);
+  const time = outcome.finished && outcome.errors === 0 && (previous.bestTimeMs === undefined || score || fasterAtSameScore);
   const next: QuizRecord = { ...previous };
   if (score) next.bestScore = outcome.score;
   if (time) next.bestTimeMs = timeMs;

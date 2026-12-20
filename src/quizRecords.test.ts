@@ -37,6 +37,13 @@ describe('quiz records', () => {
     expect(quizRecord(loadQuizRecords(store), 'africa', 'easy').bestTimeMs).toBe(90000);
   });
 
+  it('replaces the best time with a slower flawless quiz that scores more, as when a level gains countries', () => {
+    const store = memoryStore();
+    saveQuizOutcome(store, 'africa', 'easy', outcome(18, 95000));
+    expect(saveQuizOutcome(store, 'africa', 'easy', outcome(21, 110000))).toEqual({ score: true, time: true });
+    expect(quizRecord(loadQuizRecords(store), 'africa', 'easy')).toEqual({ bestScore: 21, bestTimeMs: 110000, completed: true });
+  });
+
   it('compares times in whole seconds, ignoring the milliseconds past them', () => {
     const store = memoryStore();
     saveQuizOutcome(store, 'africa', 'easy', outcome(18, 95000));
